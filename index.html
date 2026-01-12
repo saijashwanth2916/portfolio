@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sai Jashwanth | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f9f7f2;
+            color: #333;
+        }
+
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            padding: 20px 8%;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444;
+            font-weight: 500;
+        }
+
+        nav .btn {
+            background: #9c8b64;
+            color: #fff;
+            padding: 8px 18px;
+            border-radius: 20px;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 60px 8%;
+        }
+
+        .hero-left {
+            width: 45%;
+        }
+
+        .hero-left h1 {
+            font-size: 3rem;
+            color: #7a6a45;
+        }
+
+        .dept {
+            font-style: italic;
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+        .hero-right {
+            width: 45%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .image-ring {
+            width: 320px;
+            height: 320px;
+            padding: 15px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #e4dfd4, #f9f7f2);
+        }
+
+        .image-ring img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        section {
+            padding: 60px 8%;
+        }
+
+        h2 {
+            text-align: center;
+            color: #7a6a45;
+            margin-bottom: 30px;
+        }
+
+        .center-text {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+            line-height: 1.7;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+        }
+
+        .icon {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .contact-links {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .contact-links a {
+            display: inline-block;
+            margin: 10px 20px;
+            font-size: 1.1rem;
+            color: #7a6a45;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-form button {
+            background: #7a6a45;
+            color: #fff;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #7a6a45;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-left, .hero-right {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="btn">Contact Me</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div class="hero-left">
+        <p>Hello, I'm</p>
+        <h1>Sai Jashwanth</h1>
+        <h3>Engineering Student | Aspiring Software Engineer</h3>
+        <p class="dept">Information Technology</p>
+        <p>Vignan Institute of Technology and Science</p>
+        <p>Currently pursuing B.Tech 2nd Year with a focus on core programming fundamentals.</p>
+    </div>
+
+    <div class="hero-right">
+        <div class="image-ring">
+            <img src="profile.jpg" alt="Sai Jashwanth">
+        </div>
+    </div>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p class="center-text">
+        I am an enthusiastic engineering student currently pursuing my B.Tech second year
+        in Information Technology at Vignan Institute of Technology and Science. I am
+        passionate about learning new technologies, strengthening my fundamentals, and
+        continuously improving my technical skills through consistent practice.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="card-container">
+        <div class="card"><div class="icon">💻</div>C Programming (Basics)</div>
+        <div class="card"><div class="icon">🐍</div>Python Programming (Basics)</div>
+        <div class="card"><div class="icon">📊</div>Data Structures – Fundamentals</div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card-container">
+        <div class="card">
+            <div class="icon">🎓</div>
+            <strong>B.Tech – Information Technology</strong><br>
+            Vignan Institute of Technology and Science<br>
+            Currently Pursuing (2nd Year)
+        </div>
+        <div class="card">
+            <div class="icon">📘</div>
+            <strong>Intermediate</strong><br>
+            Percentage: 98%
+        </div>
+        <div class="card">
+            <div class="icon">🏫</div>
+            <strong>SSC</strong><br>
+            Percentage: 92%
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Hobbies & Interests</h2>
+    <div class="card-container">
+        <div class="card"><div class="icon">🎧</div>Listening to Music</div>
+        <div class="card"><div class="icon">🏏</div>Playing Indoor & Outdoor Games</div>
+        <div class="card"><div class="icon">✍️</div>Writing & Creative Thinking</div>
+        <div class="card"><div class="icon">🚀</div>Exploring New Technologies</div>
+    </div>
+</section>
+
+<section>
+    <h2>Strengths</h2>
+    <div class="card-container">
+        <div class="card"><div class="icon">⚡</div>Quick Learner</div>
+        <div class="card"><div class="icon">🎯</div>Self-Motivated & Disciplined</div>
+        <div class="card"><div class="icon">🔄</div>Adaptable to New Environments</div>
+    </div>
+
+    <div class="contact-links">
+        <p>📧 <a href="mailto:saijashwanth296@gmail.com">saijashwanth296@gmail.com</a></p>
+        <p>💻 <a href="https://github.com/saijashwanth2916" target="_blank">
+            github.com/saijashwanth2916</a></p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email ID" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Sai Jashwanth | Engineering Portfolio
+</footer>
+
+</body>
+</html>
